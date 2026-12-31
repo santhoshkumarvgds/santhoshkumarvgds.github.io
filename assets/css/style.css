@@ -66,8 +66,8 @@ html {
         height:100%;
     } */
     .h {
-        margin-left: 50px;
-        height: 50px
+        margin-left: 10px;
+        height: auto;
     }
 
 }
@@ -91,7 +91,7 @@ html {
 @media only screen and (min-width:426px) {
     iframe{
     width: 75%;
-    height: 550;
+    height: 550px;
 }
 }
 
@@ -105,13 +105,15 @@ html {
 #header-wrap {
     width: 100%;
     position: fixed;
+    top: 0;
+    left: 0;
     background-color: rgba(0, 0, 0, .7);
     -webkit-box-shadow: 0 2px 5px 0 rgba(0, 0, 0, .26);
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, .26);
     margin: 0;
-    padding: 15;
+    padding: 15px;
     color: #fff;
-    z-index: 1
+    z-index: 10;
 }
 
 .h {
@@ -121,7 +123,7 @@ html {
 .h h1 {
     color: #fff;
     font-size: 32px;
-    margin: -6px 0 0 0;
+    margin: 0;
     font-family: Courgette, cursive;
     text-shadow: 3px 3px 6px #000;
 }
@@ -211,8 +213,15 @@ html {
 
 .menu {
     display: inline-block;
-    float: right;
-    margin-right: 5%
+    margin-right: 2%;
+}
+
+#nav {
+    margin: 0;
+}
+
+#nav li {
+    margin-top: 0;
 }
 
 .menu a {
@@ -294,7 +303,7 @@ li {
     color: #fff;
     border-radius: 30px;
 }
-#sec2{
+.sec2-arrow{
 
     text-shadow: none;
 }
@@ -318,7 +327,10 @@ section {
 }
 
 #header {
-    padding: 0
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 a {
@@ -334,7 +346,7 @@ a {
 
     background-color: rgba(0, 0, 0, .5)
 }
-arrow a{
+.arrow a{
     color:#fff;
     text-decoration:none
 }
@@ -364,7 +376,7 @@ a:active{
 }
 @-webkit-keyframes bounce{
     0%,100%,20%,50%,80%{-webkit-transform:translateY(0);transform:translateY(0)}40%{-webkit-transform:translateY(-50px);transform:translateY(-50px)}60%{-webkit-transform:translateY(-25px);transform:translateY(-25px)}}@keyframes bounce{0%,100%,20%,50%,80%{-webkit-transform:translateY(0);transform:translateY(0)}40%{-webkit-transform:translateY(-50px);transform:translateY(-50px)}60%{-webkit-transform:translateY(-25px);transform:translateY(-25px)}}.carousel-inner{opacity:.7}.fa-angle-right{left:.51vw}.fa-angle-left,.fa-angle-right{position:absolute;padding:1.5vw 2vw;background-color:#fff;color:#000;border-radius:48%;top:50%;font-size:3vw;display:inline-block;margin-top:-10px}.fa-angle-left:hover,.fa-angle-right:hover{-webkit-box-shadow:0 4px 8px 0 rgba(0,0,0,.5),0 6px 20px 0 rgba(0,0,0,.59);box-shadow:0 4px 8px 0 rgba(0,0,0,.5),0 6px 20px 0 rgba(0,0,0,.59)}
-.wrapper{position:relative;width:100%;h}#particles{position:absolute;top:0;left:0;height:100%;width:100%;z-index: 1001;}
+.wrapper{position:relative;width:100%;}#particles{position:absolute;top:0;left:0;height:100%;width:100%;z-index:0;pointer-events:none;}.head .content{position:relative;z-index:1;}
 .quate h1{
     width: 320px;
 }
