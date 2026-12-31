@@ -384,8 +384,9 @@ li a:active{
     color: white;
 }
 #main{
-    margin-top: 20%;
-    z-index: 1;
+    top: 28vh;
+    margin-top: 0;
+    z-index: 20;
     padding: 0px 10px;
     background-color: white;
     border-radius: 0px 10px 10px 0px;
@@ -397,18 +398,18 @@ li a:active{
 .sidenav {
     -webkit-box-shadow: 0 6px 15px 0 rgba(0, 0, 0, .26);
     box-shadow: 0 6px 15px 0 rgba(0, 0, 0, .26);
-    margin-top: 19.95%;
-    height: 180px;
+    margin-top: 0;
+    height: auto;
     width: 0;
     position: fixed;
-    z-index: 1;
-    top: 0;
+    z-index: 20;
+    top: 28vh;
     left: 0;
     background-color: white;
     overflow-x: hidden;
     -webkit-transition: 0.5s;
     transition: 0.5s;
-    padding-top: 60px;
+    padding: 12px 0 14px 0;
 }
 .abou h1,.footer h1,.man{
     font-family: 'Merienda', cursive;

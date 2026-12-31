@@ -105,7 +105,7 @@
       type="text/css"
     />
     <link rel="stylesheet" href="./assets/css/bootstrap.css" type="text/css" />
-    <link rel="stylesheet" href="./assets/css/style.css" type="text/css" />
+    <link rel="stylesheet" href="./assets/css/style.css?v=20261231" type="text/css" />
     <!----car-->
     <script src="./assets/js/jquery-3.3.1.min.js"></script>
     <script src="./assets/js/bootstrap.min.js"></script>
@@ -198,19 +198,18 @@
       </section>
     </div>
 
-    <div id="mySidenav" class="sidenav" style="z-index: 1">
+    <div id="mySidenav" class="sidenav">
       <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">
         <m
           style="
             color: red;
             float: right;
-            margin-top: -50px;
             margin-right: 10px;
           "
           >X</m
         >
       </a>
-      <div class="inside" style="margin-top: -50px">
+      <div class="inside" style="padding: 0 6px">
         <div style="margin-left: 5px">
           <h5 style="margin-bottom: 2px">Dark <sp>mode</sp></h5>
           <label class="switch" style="margin-left: 5px">
@@ -940,7 +939,7 @@
           //console.log(imgColor + " " + cursorColor);
           var arrowImgPath = "./assets/img/arrow/";
           $("sp,span,p i,.sec2-arrow,m,#name").css("color", cursorColor);
-          $("#html,#java,#photo,#bootstrap,#map,#resume p").css(
+          $("#html,#java,#photo,#bootstrap,#map,.ma,#resume p").css(
             "background-color",
             cursorColor
           );
